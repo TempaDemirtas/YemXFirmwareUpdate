@@ -1,0 +1,63 @@
+{
+  "VersionGroups": {
+    "GroupA": [
+      {
+        "softwareVersion": "v.1.1.4",
+        "assetsFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/assets/assets_V1.1.4.bin",
+        "firmwareFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/firmwares/firmware_V1.1.4.bin"
+      },
+      {
+        "softwareVersion": "v.1.1.5",
+        "assetsFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/assets/assets_V1.1.5.bin",
+        "firmwareFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/firmwares/firmware_V1.1.5.bin"
+      }
+    ],
+    "GroupB": [
+      {
+        "softwareVersion": "v.2.0.0",
+        "assetsFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/assets/assets_V2.0.0.bin",
+        "firmwareFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/firmwares/firmware_V2.0.0.bin"
+      },
+      {
+        "softwareVersion": "v.2.0.1",
+        "assetsFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/assets/assets_V2.0.1.bin",
+        "firmwareFileLink": "https://raw.githubusercontent.com/Tempa-Teknik/YemX/main/firmware/firmwares/firmware_V2.0.1.bin"
+      }
+    ],
+    "GroupC": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink": null
+      }
+    ],
+    "GroupD": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink": null
+      }
+    ],
+    "GroupE": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink": null
+      }
+    ],
+    "GroupF": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink": null
+      }
+    ],
+    "GroupG": [
+      {
+        "softwareVersion": null,
+        "assetsFileLink": null,
+        "firmwareFileLink": null
+      }
+    ]
+  }
+}
